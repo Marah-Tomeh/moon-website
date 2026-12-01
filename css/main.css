@@ -24,5 +24,16 @@
     display: flex;
     column-gap: 10px;
 }
+.items .row{
+    gap: 30px;
+    
+}
+.items .item{
+    width: calc( ( 100% - 90px ) / 4);
+}
+.item img{
+    width: 100%;
+}
+
 
 
