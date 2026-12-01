@@ -1,0 +1,1 @@
+.header .container{padding:60px 0}.header .container .row{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center}.headerRight ul,.logo,.menu ul{display:flex;column-gap:10px}.menu a{color:#000}.items .row{gap:30px}.items .item{width:calc((100% - 90px)/ 4)}.item img{width:100%}
