@@ -1,0 +1,28 @@
+.header .container{
+    padding: 60px 0px;
+    
+}
+.header .container .row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.logo{
+    display:flex;
+    column-gap: 10px;
+}
+.menu ul{
+    display: flex;
+    column-gap: 10px;
+}
+.menu a{
+    color: #000;
+}
+.headerRight ul{
+    display: flex;
+    column-gap: 10px;
+}
+
+
